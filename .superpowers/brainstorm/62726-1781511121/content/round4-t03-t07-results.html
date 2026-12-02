@@ -1,0 +1,89 @@
+<h2>Round 4 结果：T03 / T07</h2>
+<p class="subtitle">继续验证图生图 / 图生动图的输入身份锁定：裁片边界、组件比例、导航点规格和多帧稳定性。</p>
+
+<div class="section">
+  <div class="mockup">
+    <div class="mockup-header">产物完整性</div>
+    <div class="mockup-body">
+      <table style="width:100%; border-collapse: collapse;">
+        <thead>
+          <tr>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">ID</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">产物目录</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">尺寸 / 帧数</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">结论</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding:8px;">T03</td>
+            <td style="padding:8px;">outputs/20260615-221631-round4-image-to-image-sleep-summary-card</td>
+            <td style="padding:8px;">2135 x 737</td>
+            <td style="padding:8px;">比例基本保留；裁片可见范围没有严格保留。</td>
+          </tr>
+          <tr>
+            <td style="padding:8px;">T07</td>
+            <td style="padding:8px;">outputs/20260615-221631-round4-image-to-animation-wearable-swiper-dot</td>
+            <td style="padding:8px;">8 帧 GIF</td>
+            <td style="padding:8px;">未扩成完整页面；组件几何和点规格漂移。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="cards">
+  <div class="card selected">
+    <div class="card-body">
+      <h3>T03 主要观察</h3>
+      <p>通过：没有再生成超宽完整页面，宽横比例和顶部健康页节奏基本保住。</p>
+      <p>疑点：参考图只露出卡片上缘/局部三环，输出补成完整睡眠卡内容，裁片边界语义没有锁住。</p>
+      <p>补充：参考图 596 x 206，输出 2135 x 737；比例接近但像素尺寸未锁定。</p>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <h3>T07 主要观察</h3>
+      <p>通过：生成 8 帧 GIF，焦点切换可读，没有扩展成完整手表页面或健康数据页。</p>
+      <p>疑点：导航点被明显放大，主焦点高度、点距、弧形边框位置和组件尺度与参考图不一致。</p>
+      <p>补充：原始 8 帧尺寸漂移，已用 normalize-to first 合成；归一化流程可用。</p>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="mockup">
+    <div class="mockup-header">T03 证据：参考图 vs 输出</div>
+    <div class="mockup-body">
+      <img src="/Users/lin/Documents/Myskills/wearable-image-generation/outputs/20260615-221631-round4-image-to-image-sleep-summary-card/comparison.jpg" style="max-width:100%; border-radius:8px; border:1px solid #ddd;" />
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="mockup">
+    <div class="mockup-header">T07 证据：8 帧联系表</div>
+    <div class="mockup-body">
+      <img src="/Users/lin/Documents/Myskills/wearable-image-generation/outputs/20260615-221631-round4-image-to-animation-wearable-swiper-dot/contact-sheet.jpg" style="max-width:100%; border-radius:8px; border:1px solid #ddd;" />
+    </div>
+  </div>
+</div>
+
+<div class="options">
+  <div class="option" data-choice="round4-feedback" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>反馈 Round 4 问题</h3>
+      <p>把 T03/T07 的裁片边界和组件几何问题交给开发对话继续修。</p>
+    </div>
+  </div>
+  <div class="option" data-choice="round4-continue" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>继续下一组</h3>
+      <p>继续验证 T01/T02/T04/T08 的剩余回归点或重新跑全量 8 用例。</p>
+    </div>
+  </div>
+</div>
+

@@ -23,10 +23,14 @@
 wearable-image-generation/
 ├── SKILL.md
 ├── agents/openai.yaml
+├── assets/visual-choices/
+│   ├── index.html
+│   └── *.webp
 ├── references/
 │   ├── design-requirements.md
 │   ├── generation-workflows.md
 │   ├── source-material-setup.md
+│   ├── visual-style-choices.md
 │   ├── phone-health-app-design-constraints.md
 │   └── wearable-ux-guidelines.md
 └── 运动健康素材/
@@ -56,6 +60,7 @@ wearable-image-generation/
 - `SKILL.md`
 - `agents/openai.yaml`
 - `references/` 下的精简规则和两份内置设计规范
+- `assets/visual-choices/` 下的离线图册和出稿前选样图，与 `references/visual-style-choices.md` 一起保留
 - 用户自有的示例提示词或生成示例
 - 用户自有的图标或预览图
 

@@ -1,0 +1,68 @@
+<h2>Batch 3 结果：文生动图</h2>
+<p class="subtitle">T05 / T06 均已生成 3 张关键帧、animation.gif 和 generation-report.md。</p>
+
+<div class="section">
+  <div class="mockup">
+    <div class="mockup-header">产物完整性</div>
+    <div class="mockup-body">
+      <table style="width:100%; border-collapse: collapse; font-size: 13px;">
+        <thead>
+          <tr>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">ID</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">产物目录</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">GIF</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">状态</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding:8px;">T05</td>
+            <td>outputs/20260615-171724-text-to-animation-wearable-heart-curve-day</td>
+            <td>1254 x 1254 / 3 帧</td>
+            <td>frames + gif + report OK</td>
+          </tr>
+          <tr>
+            <td style="padding:8px;">T06</td>
+            <td>outputs/20260615-171724-text-to-animation-phone-sync-complete</td>
+            <td>852 x 1846 / 3 帧</td>
+            <td>frames + gif + report OK</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="cards">
+  <div class="card" data-choice="t05-issue" onclick="toggleSelect(this)">
+    <div class="card-body">
+      <h3>T05 主要观察</h3>
+      <p>关键状态清楚：00:00 起点、12:00 过程、24:00 完整曲线。时间轴格式符合参考。</p>
+      <p><strong>疑点：</strong>默认 3 帧导致曲线刷新不流畅；右侧纵轴刻度仍略靠近圆形边缘。</p>
+    </div>
+  </div>
+  <div class="card" data-choice="t06-issue" onclick="toggleSelect(this)">
+    <div class="card-body">
+      <h3>T06 主要观察</h3>
+      <p>同步状态连续：28% → 76% → 100%，完成 Toast 未遮挡底部导航。</p>
+      <p><strong>疑点：</strong>三帧均混入偏 iOS 的状态栏和 home indicator；设备图像偏真实渲染。</p>
+    </div>
+  </div>
+</div>
+
+<div class="options">
+  <div class="option" data-choice="continue-batch4" onclick="toggleSelect(this)">
+    <div class="letter">→</div>
+    <div class="content">
+      <h3>继续 Batch 4</h3>
+      <p>接受这些问题记录，进入图生动图 T07/T08。</p>
+    </div>
+  </div>
+  <div class="option" data-choice="discuss-batch3" onclick="toggleSelect(this)">
+    <div class="letter">?</div>
+    <div class="content">
+      <h3>先讨论 Batch 3</h3>
+      <p>调整严重级别或补充更多动画问题后再继续。</p>
+    </div>
+  </div>
+</div>

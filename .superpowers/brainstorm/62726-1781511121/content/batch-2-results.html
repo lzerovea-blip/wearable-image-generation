@@ -1,0 +1,68 @@
+<h2>Batch 2 结果：图生图</h2>
+<p class="subtitle">T03 / T04 均已生成 final.png 和 generation-report.md。下面是第一轮观察点。</p>
+
+<div class="section">
+  <div class="mockup">
+    <div class="mockup-header">产物完整性</div>
+    <div class="mockup-body">
+      <table style="width:100%; border-collapse: collapse; font-size: 13px;">
+        <thead>
+          <tr>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">ID</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">产物目录</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">尺寸</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">状态</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding:8px;">T03</td>
+            <td>outputs/20260615-170725-image-to-image-sleep-summary-card</td>
+            <td>2137 x 736</td>
+            <td>final.png + report OK</td>
+          </tr>
+          <tr>
+            <td style="padding:8px;">T04</td>
+            <td>outputs/20260615-170725-image-to-image-workout-mode-list</td>
+            <td>1254 x 1254</td>
+            <td>final.png + report OK</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="cards">
+  <div class="card" data-choice="t03-issue" onclick="toggleSelect(this)">
+    <div class="card-body">
+      <h3>T03 主要观察</h3>
+      <p>睡眠内容替换成功，包含时长、质量、评分和睡眠阶段图。</p>
+      <p><strong>疑点：</strong>图生图保留项不稳，输入裁片结构漂移成超宽横向页面，参考卡片比例和节奏没有保留。</p>
+    </div>
+  </div>
+  <div class="card" data-choice="t04-issue" onclick="toggleSelect(this)">
+    <div class="card-body">
+      <h3>T04 主要观察</h3>
+      <p>圆形运动模式列表整体可用，运动项目中文标签清楚。</p>
+      <p><strong>疑点：</strong>中心项放大过度，不像 108% 缩放；顶部项目安全区略紧。</p>
+    </div>
+  </div>
+</div>
+
+<div class="options">
+  <div class="option" data-choice="continue-batch3" onclick="toggleSelect(this)">
+    <div class="letter">→</div>
+    <div class="content">
+      <h3>继续 Batch 3</h3>
+      <p>接受这些问题记录，进入文生动图 T05/T06。</p>
+    </div>
+  </div>
+  <div class="option" data-choice="discuss-batch2" onclick="toggleSelect(this)">
+    <div class="letter">?</div>
+    <div class="content">
+      <h3>先讨论 Batch 2</h3>
+      <p>调整严重级别或补充更多视觉问题后再继续。</p>
+    </div>
+  </div>
+</div>

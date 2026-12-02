@@ -1,0 +1,63 @@
+<h2>Batch 1 结果修订：文生图</h2>
+<p class="subtitle">已合并你的两条反馈：T01 三环颜色参考不足，T02 时间轴格式未参考功能截图。</p>
+
+<div class="section">
+  <div class="mockup">
+    <div class="mockup-header">更新后的问题清单</div>
+    <div class="mockup-body">
+      <table style="width:100%; border-collapse: collapse; font-size: 13px;">
+        <thead>
+          <tr>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">ID</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">级别</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">问题</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">建议修复</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding:8px;">T01</td>
+            <td>P2</td>
+            <td>状态栏、电量样式和底部 home indicator 偏 iOS，不够 HarmonyOS。</td>
+            <td>提示词禁止 iOS 系统壳层，改用 HarmonyOS 风格或弱化系统状态栏。</td>
+          </tr>
+          <tr>
+            <td style="padding:8px;">T01</td>
+            <td>P2</td>
+            <td>底部三环配色没有参考健康首页三环功能截图。</td>
+            <td>提示词锁定三环色彩关系：外圈暖橙/红橙，中圈黄色/暖色，内圈浅蓝/青蓝。</td>
+          </tr>
+          <tr>
+            <td style="padding:8px;">T02</td>
+            <td>P2</td>
+            <td>时间轴没有参考功能截图，显示为 0点/24点，缺少 12:00。</td>
+            <td>提示词强制显示 00:00、12:00、24:00，禁止 0点/24点 替代。</td>
+          </tr>
+          <tr>
+            <td style="padding:8px;">T02</td>
+            <td>P3</td>
+            <td>右侧纵轴刻度、24点和底部箭头偏贴近圆形边缘。</td>
+            <td>提示词要求坐标轴标签与底部控件全部内收，保留明显圆屏安全距离。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="options">
+  <div class="option" data-choice="continue-batch2-v2" onclick="toggleSelect(this)">
+    <div class="letter">→</div>
+    <div class="content">
+      <h3>继续 Batch 2</h3>
+      <p>按修订后的问题记录进入图生图 T03/T04。</p>
+    </div>
+  </div>
+  <div class="option" data-choice="more-batch1-notes" onclick="toggleSelect(this)">
+    <div class="letter">+</div>
+    <div class="content">
+      <h3>继续补充 Batch 1</h3>
+      <p>如果还有颜色、文字、图标或布局问题，先继续补齐。</p>
+    </div>
+  </div>
+</div>

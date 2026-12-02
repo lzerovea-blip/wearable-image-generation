@@ -1,0 +1,68 @@
+<h2>Batch 1 结果：文生图</h2>
+<p class="subtitle">T01 / T02 均已生成 final.png 和 generation-report.md。下面是第一轮观察点，供我们一起确认问题严重级别。</p>
+
+<div class="section">
+  <div class="mockup">
+    <div class="mockup-header">产物完整性</div>
+    <div class="mockup-body">
+      <table style="width:100%; border-collapse: collapse; font-size: 13px;">
+        <thead>
+          <tr>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">ID</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">产物目录</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">尺寸</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">状态</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding:8px;">T01</td>
+            <td>outputs/20260615-164041-text-to-image-phone-health-overview</td>
+            <td>852 x 1846</td>
+            <td>final.png + report OK</td>
+          </tr>
+          <tr>
+            <td style="padding:8px;">T02</td>
+            <td>outputs/20260615-164041-text-to-image-wearable-heart-trend</td>
+            <td>1254 x 1254</td>
+            <td>final.png + report OK</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="cards">
+  <div class="card" data-choice="t01-issue" onclick="toggleSelect(this)">
+    <div class="card-body">
+      <h3>T01 主要观察</h3>
+      <p>手机健康首页整体可用：中文、数据、卡片层级、底部五栏导航都较清楚。</p>
+      <p><strong>疑点：</strong>状态栏、电量样式和底部 home indicator 更像 iOS，不够 HarmonyOS。</p>
+    </div>
+  </div>
+  <div class="card" data-choice="t02-issue" onclick="toggleSelect(this)">
+    <div class="card-body">
+      <h3>T02 主要观察</h3>
+      <p>圆形心率页整体可用：心率数字、趋势曲线、静息/最高指标明确。</p>
+      <p><strong>疑点：</strong>右侧纵轴刻度、24点和底部箭头偏贴近圆形边缘，安全区略紧。</p>
+    </div>
+  </div>
+</div>
+
+<div class="options">
+  <div class="option" data-choice="continue-batch2" onclick="toggleSelect(this)">
+    <div class="letter">→</div>
+    <div class="content">
+      <h3>继续 Batch 2</h3>
+      <p>接受这些问题记录，进入图生图 T03/T04。</p>
+    </div>
+  </div>
+  <div class="option" data-choice="discuss-batch1" onclick="toggleSelect(this)">
+    <div class="letter">?</div>
+    <div class="content">
+      <h3>先讨论 Batch 1</h3>
+      <p>调整严重级别或补充更多视觉问题后再继续。</p>
+    </div>
+  </div>
+</div>

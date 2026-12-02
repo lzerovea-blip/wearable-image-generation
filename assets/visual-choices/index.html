@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>运动健康控件选样</title>
+<style>
+:root{color-scheme:light;font-family:"HarmonyOS Sans SC","PingFang SC","Microsoft YaHei",sans-serif;color:#18242f;background:#f1f3f5}
+*{box-sizing:border-box}
+body{max-width:1080px;margin:0 auto;padding:clamp(16px,4vw,40px)}
+h1{font-size:clamp(26px,4vw,34px);margin:0 0 .35em}
+header p{margin:0 0 1em;line-height:1.6;color:#405064}
+nav{display:flex;flex-wrap:wrap;gap:8px 12px;margin:1rem 0 2rem}
+a{color:#174c56;text-underline-offset:.2em}
+nav a{display:inline-flex;align-items:center;min-height:42px;padding:6px 13px;border:1px solid #b9c6cc;border-radius:12px;text-decoration:none;background:#fcfdfd}
+a:focus-visible{outline:3px solid #177b79;outline-offset:3px}
+h2{font-size:22px;line-height:1.3;margin:1.4em 0 .6em}
+section{scroll-margin-block:1em}
+figure{margin:0 0 18px;scroll-margin-block:12px}
+figure a{display:block;border:1px solid #ced5dc;border-radius:14px;overflow:hidden}
+figure img{width:100%;height:auto;display:block}
+footer{padding-bottom:20px}
+.swipe-tip{display:none}
+@media(max-width:720px){
+  .swipe-tip{display:inline}
+  figure{overflow-x:auto;border:1px solid #ced5dc;border-radius:14px}
+  figure a{min-width:32rem;border:0;border-radius:0}
+  figure.three-options a{min-width:48rem}
+  figure a:focus-visible{outline-offset:-3px}
+}
+</style>
+</head>
+<body>
+<header id="top">
+  <h1>运动健康控件选样</h1>
+  <p>点击小样可看大图。<span class="swipe-tip">左右滑动可比较同组方案。</span>选好后，在对话里回复样式名称，可跨组搭配。</p>
+</header>
+<nav aria-label="控件分类">
+  <a href="#surface-group">卡片、配色与图标</a>
+  <a href="#data-group">健康数据</a>
+  <a href="#control-group">选择、操作与反馈</a>
+  <a href="#watch-group">圆表</a>
+</nav>
+<main>
+<section id="surface-group" aria-labelledby="surface-group-title">
+  <h2 id="surface-group-title">卡片、配色与图标</h2>
+  <figure id="surfaces" class="three-options"><a href="surfaces.webp"><img src="surfaces.webp" width="1346" height="389" loading="lazy" alt="手机主卡 · 边框与材质。纯色卡、细描边卡、毛玻璃卡。"></a></figure>
+  <figure id="glass" class="three-options"><a href="glass.webp"><img src="glass.webp" width="1346" height="483" loading="lazy" alt="手机主卡 · 毛玻璃强度。清透细框、柔雾玻璃、厚磨砂。"></a></figure>
+  <figure id="palette" class="three-options"><a href="palette.webp"><img src="palette.webp" width="1346" height="374" loading="lazy" alt="手机 · 整体配色。银杏青、夜间靛紫、晨光琥珀。"></a></figure>
+  <figure id="icons" class="three-options"><a href="icons.webp"><img src="icons.webp" width="1346" height="368" loading="lazy" alt="功能图标 · 同一组健康指标。线性、实心、双色扁平。"></a></figure>
+</section>
+<section id="data-group" aria-labelledby="data-group-title">
+  <h2 id="data-group-title">健康数据</h2>
+  <figure id="readouts" class="three-options"><a href="readouts.webp"><img src="readouts.webp" width="1346" height="374" loading="lazy" alt="指标读数 · 年龄差。单主数、主数加变化、起止并排。"></a></figure>
+  <figure id="curves" class="three-options"><a href="curves.webp"><img src="curves.webp" width="1346" height="512" loading="lazy" alt="趋势图 · 线型。雾紫细线、冰蓝渐层、逐周刻点。"></a></figure>
+  <figure id="forecast"><a href="forecast.webp"><img src="forecast.webp" width="912" height="458" loading="lazy" alt="预测 · 历史与未来。实线与虚线、虚线与范围带。"></a></figure>
+  <figure id="progress" class="three-options"><a href="progress.webp"><img src="progress.webp" width="1346" height="374" loading="lazy" alt="进度 · 基线积累。环形进度、横向进度、完成数与目标。"></a></figure>
+  <figure id="range"><a href="range.webp"><img src="range.webp" width="912" height="410" loading="lazy" alt="区间柱 · 最低值与最高值。区间柱、区间柱加端点值。"></a></figure>
+  <figure id="stages"><a href="stages.webp"><img src="stages.webp" width="912" height="423" loading="lazy" alt="时间分期 · 睡眠阶段。连续色带、分层阶梯带。"></a></figure>
+  <figure id="share"><a href="share.webp"><img src="share.webp" width="912" height="368" loading="lazy" alt="构成占比 · 同一批时段。环形占比、百分比堆叠条。"></a></figure>
+  <figure id="factors" class="three-options"><a href="factors.webp"><img src="factors.webp" width="1346" height="438" loading="lazy" alt="因素分析 · 年龄差贡献。分组列表、左右对照、双向贡献条。"></a></figure>
+</section>
+<section id="control-group" aria-labelledby="control-group-title">
+  <h2 id="control-group-title">选择、操作与反馈</h2>
+  <figure id="period"><a href="period.webp"><img src="period.webp" width="912" height="368" loading="lazy" alt="周期切换 · 周视图。下划线页签、分段胶囊。"></a></figure>
+  <figure id="plans"><a href="plans.webp"><img src="plans.webp" width="912" height="401" loading="lazy" alt="方案选择 · 单选。紧凑单选行、带说明的单选卡。"></a></figure>
+  <figure id="actions"><a href="actions.webp"><img src="actions.webp" width="912" height="446" loading="lazy" alt="操作按钮 · 主次与禁用。主按钮＋次按钮、主按钮＋文字操作。"></a></figure>
+  <figure id="slider"><a href="slider.webp"><img src="slider.webp" width="912" height="386" loading="lazy" alt="滑杆 · 目标值标注。标题行显示数值、滑块上方显示数值。"></a></figure>
+  <figure id="form"><a href="form.webp"><img src="form.webp" width="912" height="387" loading="lazy" alt="报告校对 · 表单分组。分隔行、独立字段框。"></a></figure>
+  <figure id="feedback"><a href="feedback.webp"><img src="feedback.webp" width="912" height="537" loading="lazy" alt="状态反馈 · 同一报告流程。行内状态、分块提示。"></a></figure>
+</section>
+<section id="watch-group" aria-labelledby="watch-group-title">
+  <h2 id="watch-group-title">圆表</h2>
+  <figure id="watch-summary"><a href="watch-summary.webp"><img src="watch-summary.webp" width="912" height="500" loading="lazy" alt="圆表摘要 · 纯色列表。合并列表与弱分隔、独立纯色行。"></a></figure>
+  <figure id="watch-palette" class="three-options"><a href="watch-palette.webp"><img src="watch-palette.webp" width="1346" height="462" loading="lazy" alt="圆表 · 整体配色。银杏青、夜间靛紫、晨光琥珀。"></a></figure>
+</section>
+</main>
+<footer><a href="#top">回到目录</a></footer>
+</body>
+</html>

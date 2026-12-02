@@ -1,0 +1,31 @@
+<h2>第一轮测试批次选择</h2>
+<p class="subtitle">先决定我们要跑多宽。我的建议是 B：覆盖四项能力，同时保持结果数量适合一起逐张分析。</p>
+
+<div class="options">
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>轻量冒烟：4 个用例</h3>
+      <p>每项能力各 1 个：文生图、图生图、文生动图、图生动图。成本最低，主要验证执行链路和输出目录规范。</p>
+    </div>
+  </div>
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>标准回归：8 个用例（推荐）</h3>
+      <p>每项能力各 2 个：覆盖手机 App 与圆形穿戴屏。能同时观察字体、安全区、组件、数据可读性、动画三帧一致性。</p>
+    </div>
+  </div>
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>扩展压力：12-16 个用例</h3>
+      <p>增加方形穿戴屏、异常/失败处理、低质量参考图、复杂图表和多状态动画。问题更全，但生成与分析成本明显更高。</p>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>结果分析方式</h3>
+  <p>每个用例都会记录：输入、参考图、产物路径、是否符合输出规范、视觉问题、规范偏差、建议导回开发的修复项。</p>
+</div>

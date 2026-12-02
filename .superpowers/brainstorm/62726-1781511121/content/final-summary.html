@@ -1,0 +1,77 @@
+<h2>8 个标准回归用例总总结</h2>
+<p class="subtitle">四项能力均能产出文件；问题集中在系统壳层、参考图保真、圆屏安全区、动图帧数和输入图身份锁定。</p>
+
+<div class="section">
+  <div class="mockup">
+    <div class="mockup-header">问题分布</div>
+    <div class="mockup-body">
+      <table style="width:100%; border-collapse: collapse;">
+        <thead>
+          <tr>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">级别</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">数量</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">重点</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding:8px;">P1</td>
+            <td style="padding:8px;">1</td>
+            <td style="padding:8px;">动画默认 3 帧导致连续曲线刷新不流畅。</td>
+          </tr>
+          <tr>
+            <td style="padding:8px;">P2</td>
+            <td style="padding:8px;">6</td>
+            <td style="padding:8px;">iOS 系统壳层、三环颜色、时间轴格式、图生图比例漂移、108% 缩放、手机动图底部状态栏。</td>
+          </tr>
+          <tr>
+            <td style="padding:8px;">P3</td>
+            <td style="padding:8px;">7</td>
+            <td style="padding:8px;">圆屏安全区、设备缩略图风格、组件裁片保真、弱参考图处理。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="cards">
+  <div class="card">
+    <div class="card-body">
+      <h3>最高优先级</h3>
+      <p>动图规则不要限制为 3 帧；3 帧只作为最低关键状态，连续动效建议 8-12 帧以上。</p>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <h3>共性修复</h3>
+      <p>手机 App 禁止 iOS 状态栏、电量样式和 home indicator；图生任务默认锁定输入画幅、裁片边界和组件身份。</p>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="mockup">
+    <div class="mockup-header">可导入开发对话的文件</div>
+    <div class="mockup-body">
+      <p><code>outputs/20260615-standard-regression-summary.md</code></p>
+    </div>
+  </div>
+</div>
+
+<div class="options">
+  <div class="option" data-choice="summary-ok" onclick="toggleSelect(this)">
+    <div class="letter">✓</div>
+    <div class="content">
+      <h3>这版可以</h3>
+      <p>问题清单可以交给开发对话修复。</p>
+    </div>
+  </div>
+  <div class="option" data-choice="summary-more-notes" onclick="toggleSelect(this)">
+    <div class="letter">+</div>
+    <div class="content">
+      <h3>继续补充</h3>
+      <p>如果还要加严重级别、证据或开发建议，继续补齐。</p>
+    </div>
+  </div>
+</div>

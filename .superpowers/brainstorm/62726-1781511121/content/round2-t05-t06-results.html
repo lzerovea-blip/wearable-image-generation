@@ -1,0 +1,68 @@
+<h2>二轮回归结果：T05 / T06</h2>
+<p class="subtitle">开发修复后先验证两个最高风险项：动图帧数与 HarmonyOS 手机系统壳层。</p>
+
+<div class="section">
+  <div class="mockup">
+    <div class="mockup-header">产物完整性</div>
+    <div class="mockup-body">
+      <table style="width:100%; border-collapse: collapse;">
+        <thead>
+          <tr>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">ID</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">产物目录</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">帧数</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">结论</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding:8px;">T05</td>
+            <td style="padding:8px;">outputs/20260615-184333-round2-text-to-animation-wearable-heart-curve-day</td>
+            <td style="padding:8px;">9 帧</td>
+            <td style="padding:8px;">帧数修复通过；中间帧页面类型漂移。</td>
+          </tr>
+          <tr>
+            <td style="padding:8px;">T06</td>
+            <td style="padding:8px;">outputs/20260615-184333-round2-text-to-animation-phone-sync-complete</td>
+            <td style="padding:8px;">8 帧</td>
+            <td style="padding:8px;">系统壳层改善；原始帧尺寸不一致导致首次合成失败。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="cards">
+  <div class="card">
+    <div class="card-body">
+      <h3>T05 回归观察</h3>
+      <p>通过：产物为 9 帧，修复了第一轮“只有 3 帧不流畅”的问题。</p>
+      <p>疑点：帧 3-5 混入健康总览卡片，页面类型从心率趋势页漂移；右侧纵轴仍偏贴边。</p>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <h3>T06 回归观察</h3>
+      <p>通过：8 帧同步状态连续，未见明显 iOS home indicator，Toast 避让底部导航。</p>
+      <p>疑点：原始关键帧尺寸不一致导致 GIF 合成失败一次；设备缩略图仍偏真实手表渲染。</p>
+    </div>
+  </div>
+</div>
+
+<div class="options">
+  <div class="option" data-choice="round2-fix-first" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>先反馈修复</h3>
+      <p>把 T05/T06 二轮问题交给开发对话，修完再继续。</p>
+    </div>
+  </div>
+  <div class="option" data-choice="round2-continue-more" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>继续跑下一组</h3>
+      <p>进入 T03/T07 图生保真回归，继续验证输入图身份锁定。</p>
+    </div>
+  </div>
+</div>

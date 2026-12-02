@@ -1,0 +1,68 @@
+<h2>三轮回归结果：T05 / T06</h2>
+<p class="subtitle">验证开发第二次修复：页面类型锁定、关键帧同尺寸/归一化、设备缩略图风格。</p>
+
+<div class="section">
+  <div class="mockup">
+    <div class="mockup-header">产物完整性</div>
+    <div class="mockup-body">
+      <table style="width:100%; border-collapse: collapse;">
+        <thead>
+          <tr>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">ID</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">产物目录</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">帧数</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">结论</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding:8px;">T05</td>
+            <td style="padding:8px;">outputs/20260615-193915-round3-text-to-animation-wearable-heart-curve-day</td>
+            <td style="padding:8px;">8 帧</td>
+            <td style="padding:8px;">页面类型锁定通过；右侧纵轴/导航点仍偏贴边。</td>
+          </tr>
+          <tr>
+            <td style="padding:8px;">T06</td>
+            <td style="padding:8px;">outputs/20260615-193915-round3-text-to-animation-phone-sync-complete</td>
+            <td style="padding:8px;">8 帧</td>
+            <td style="padding:8px;">系统壳层和归一化流程通过；设备图仍偏真实手表渲染。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="cards">
+  <div class="card">
+    <div class="card-body">
+      <h3>T05 主要观察</h3>
+      <p>通过：8 帧、尺寸一致、直接合成成功；没有再混入健康总览卡片。</p>
+      <p>疑点：右侧纵轴和蓝色竖向点仍贴近圆形边缘；如果心率趋势页不需要 Swiper 点，应禁止额外生成。</p>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <h3>T06 主要观察</h3>
+      <p>通过：8 帧、无明显 iOS home indicator，Toast 避让底部导航；尺寸归一化后合成成功。</p>
+      <p>疑点：原始帧尺寸仍漂移；设备图仍是完整真实手表，而不是 App 内扁平组件缩略图。</p>
+    </div>
+  </div>
+</div>
+
+<div class="options">
+  <div class="option" data-choice="round3-feedback" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>反馈残留问题</h3>
+      <p>把 T05/T06 的少量残留问题继续交给开发对话。</p>
+    </div>
+  </div>
+  <div class="option" data-choice="round3-continue" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>继续下一组</h3>
+      <p>进入 T03/T07 图生保真回归，验证输入图身份锁定。</p>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,89 @@
+<h2>Round 6 结果：T03 / T07</h2>
+<p class="subtitle">验证开发新一稿：T07 确定性 Swiper 后处理、T03 组件裁片尺寸归一化。</p>
+
+<div class="section">
+  <div class="mockup">
+    <div class="mockup-header">产物完整性</div>
+    <div class="mockup-body">
+      <table style="width:100%; border-collapse: collapse;">
+        <thead>
+          <tr>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">ID</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">产物目录</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">尺寸 / 帧数</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">结论</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding:8px;">T03</td>
+            <td style="padding:8px;">outputs/20260616-000333-round6-image-to-image-sleep-summary-card</td>
+            <td style="padding:8px;">596 x 206</td>
+            <td style="padding:8px;">尺寸归一化通过；仍有信息密度和状态栏 P3。</td>
+          </tr>
+          <tr>
+            <td style="padding:8px;">T07</td>
+            <td style="padding:8px;">outputs/20260616-000333-round6-image-to-animation-wearable-swiper-dot</td>
+            <td style="padding:8px;">49 x 210 / 8 帧</td>
+            <td style="padding:8px;">P2 主问题修复；清除框背景有轻微矩形痕迹。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="cards">
+  <div class="card selected">
+    <div class="card-body">
+      <h3>T07 主要观察</h3>
+      <p>通过：使用确定性脚本生成 8 帧，所有帧保持 49 x 210；校验脚本确认清除框外像素不变。</p>
+      <p>修复：不再出现大尺寸组件重绘、点距漂移、弧边漂移或帧尺寸漂移。</p>
+      <p>疑点：放大后仍可见清除框矩形背景痕迹，属于 P3。</p>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <h3>T03 主要观察</h3>
+      <p>通过：最终 final.png 已归一到参考图尺寸 596 x 206。</p>
+      <p>疑点：左侧仍新增睡眠图标、标题和副标题，局部信息密度偏高。</p>
+      <p>补充：状态栏仍偏通用手机/iOS 化。</p>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="mockup">
+    <div class="mockup-header">T07 证据：8 帧联系表</div>
+    <div class="mockup-body">
+      <img src="/Users/lin/Documents/Myskills/wearable-image-generation/outputs/20260616-000333-round6-image-to-animation-wearable-swiper-dot/contact-sheet.jpg" style="max-width:100%; border-radius:8px; border:1px solid #ddd;" />
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="mockup">
+    <div class="mockup-header">T03 证据：参考图 / 原始生成 / 归一化输出</div>
+    <div class="mockup-body">
+      <img src="/Users/lin/Documents/Myskills/wearable-image-generation/outputs/20260616-000333-round6-image-to-image-sleep-summary-card/comparison.jpg" style="max-width:100%; border-radius:8px; border:1px solid #ddd;" />
+    </div>
+  </div>
+</div>
+
+<div class="options">
+  <div class="option" data-choice="round6-feedback" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>反馈剩余 P3</h3>
+      <p>把 T07 清除框痕迹、T03 信息密度和状态栏问题交给开发对话微调。</p>
+    </div>
+  </div>
+  <div class="option" data-choice="round6-continue" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>继续验证其他用例</h3>
+      <p>可以转向 T04/T08，检查列表缩放和同步状态图生动图的输入身份保留。</p>
+    </div>
+  </div>
+</div>
+

@@ -1,0 +1,89 @@
+<h2>Round 5 结果：T03 / T07</h2>
+<p class="subtitle">验证开发新一稿：T03 裁片边界保真、T07 小组件像素级几何锁定。</p>
+
+<div class="section">
+  <div class="mockup">
+    <div class="mockup-header">产物完整性</div>
+    <div class="mockup-body">
+      <table style="width:100%; border-collapse: collapse;">
+        <thead>
+          <tr>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">ID</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">产物目录</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">尺寸 / 帧数</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">结论</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding:8px;">T03</td>
+            <td style="padding:8px;">outputs/20260615-225944-round5-image-to-image-sleep-summary-card</td>
+            <td style="padding:8px;">2132 x 737</td>
+            <td style="padding:8px;">裁片边界明显改善；剩余信息密度、尺寸和状态栏问题。</td>
+          </tr>
+          <tr>
+            <td style="padding:8px;">T07</td>
+            <td style="padding:8px;">outputs/20260615-225944-round5-image-to-animation-wearable-swiper-dot</td>
+            <td style="padding:8px;">8 帧 GIF</td>
+            <td style="padding:8px;">小组件几何锁定未生效；帧间漂移更明显。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="cards">
+  <div class="card selected">
+    <div class="card-body">
+      <h3>T03 主要观察</h3>
+      <p>通过：没有再补全睡眠卡下半部，裁片关系基本保住。</p>
+      <p>疑点：左侧新增睡眠图标、标题和副标题，局部信息密度仍高于参考图。</p>
+      <p>补充：输出仍是放大尺寸；状态栏仍偏通用手机/iOS 化。</p>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <h3>T07 主要观察</h3>
+      <p>通过：8 帧 GIF 可合成，焦点移动大体可读。</p>
+      <p>疑点：点半径、点距、主焦点高度、弧边位置和裁片尺度均被重绘，未做到像素级几何锁定。</p>
+      <p>补充：原始帧尺寸从 793 x 1984 到 877 x 1794 不等，归一化只能兜底。</p>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="mockup">
+    <div class="mockup-header">T03 证据：参考图 vs Round 5 输出</div>
+    <div class="mockup-body">
+      <img src="/Users/lin/Documents/Myskills/wearable-image-generation/outputs/20260615-225944-round5-image-to-image-sleep-summary-card/comparison.jpg" style="max-width:100%; border-radius:8px; border:1px solid #ddd;" />
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="mockup">
+    <div class="mockup-header">T07 证据：8 帧联系表</div>
+    <div class="mockup-body">
+      <img src="/Users/lin/Documents/Myskills/wearable-image-generation/outputs/20260615-225944-round5-image-to-animation-wearable-swiper-dot/contact-sheet.jpg" style="max-width:100%; border-radius:8px; border:1px solid #ddd;" />
+    </div>
+  </div>
+</div>
+
+<div class="options">
+  <div class="option" data-choice="round5-feedback" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>反馈 Round 5 问题</h3>
+      <p>重点反馈 T07：提示词约束不够，需要确定性小组件编辑/后处理验收。</p>
+    </div>
+  </div>
+  <div class="option" data-choice="round5-continue" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>继续回归</h3>
+      <p>下一轮可重测 T07，或转去验证 T04/T08 的输入图身份保留。</p>
+    </div>
+  </div>
+</div>
+

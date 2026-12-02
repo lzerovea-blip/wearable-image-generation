@@ -1,0 +1,48 @@
+<h2>8 个标准回归用例</h2>
+<p class="subtitle">均衡覆盖四项能力、手机 App、圆形穿戴屏、静态图和 GIF 动画。</p>
+
+<div class="section">
+  <div class="mockup">
+    <div class="mockup-header">测试矩阵</div>
+    <div class="mockup-body">
+      <table style="width:100%; border-collapse: collapse; font-size: 13px;">
+        <thead>
+          <tr>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">ID</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">能力</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">载体</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">场景</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">重点检查</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td style="padding:8px;">T01</td><td>文生图</td><td>手机 App</td><td>健康总览：步数、心率、睡眠、底部五栏导航</td><td>鸿蒙字体、卡片层级、底部导航、安全区</td></tr>
+          <tr><td style="padding:8px;">T02</td><td>文生图</td><td>圆形穿戴屏</td><td>心率趋势页：圆屏健康数据可读</td><td>26vp/20vp/6vp 安全区、居中、图表可读</td></tr>
+          <tr><td style="padding:8px;">T03</td><td>图生图</td><td>手机 App</td><td>健康三环总览卡改成睡眠总览卡</td><td>保留卡片节奏、替换内容、字体和数据语义</td></tr>
+          <tr><td style="padding:8px;">T04</td><td>图生图</td><td>圆形穿戴屏</td><td>圆屏列表缩放改成运动模式列表</td><td>中心项 108%、边缘不裁切、图标清晰</td></tr>
+          <tr><td style="padding:8px;">T05</td><td>文生动图</td><td>圆形穿戴屏</td><td>运动开始到进行中</td><td>三帧对应起始/反馈/结果，布局稳定</td></tr>
+          <tr><td style="padding:8px;">T06</td><td>文生动图</td><td>手机 App</td><td>数据同步中到完成</td><td>Toast 避让底部导航，完成反馈克制</td></tr>
+          <tr><td style="padding:8px;">T07</td><td>图生动图</td><td>圆形穿戴屏</td><td>竖向 Swiper 导航点焦点切换</td><td>导航点同步、焦点状态、画面不漂移</td></tr>
+          <tr><td style="padding:8px;">T08</td><td>图生动图</td><td>手机 App</td><td>数据同步加载状态转完成</td><td>输入图身份保留、关键帧一致、多帧 GIF</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="options">
+  <div class="option" data-choice="approve" onclick="toggleSelect(this)">
+    <div class="letter">✓</div>
+    <div class="content">
+      <h3>这组可以</h3>
+      <p>下一步把每个用例展开成可直接执行的提示词、参考路径、产物目录和验收清单。</p>
+    </div>
+  </div>
+  <div class="option" data-choice="revise" onclick="toggleSelect(this)">
+    <div class="letter">↻</div>
+    <div class="content">
+      <h3>需要调整</h3>
+      <p>可以替换某些场景，比如加入方形穿戴屏、饮食/睡眠/血氧、失败处理或更多复杂图表。</p>
+    </div>
+  </div>
+</div>

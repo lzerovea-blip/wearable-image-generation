@@ -1,0 +1,53 @@
+<h2>8 个标准回归用例 v2</h2>
+<p class="subtitle">已按反馈调整 T05：从运动状态转换改为心率曲线从 0 点刷新到 24 点。</p>
+
+<div class="section">
+  <div class="mockup">
+    <div class="mockup-header">测试矩阵</div>
+    <div class="mockup-body">
+      <table style="width:100%; border-collapse: collapse; font-size: 13px;">
+        <thead>
+          <tr>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">ID</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">能力</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">载体</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">场景</th>
+            <th style="text-align:left; padding:8px; border-bottom:1px solid #ddd;">重点检查</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td style="padding:8px;">T01</td><td>文生图</td><td>手机 App</td><td>健康总览：步数、心率、睡眠、底部五栏导航</td><td>鸿蒙字体、卡片层级、底部导航、安全区</td></tr>
+          <tr><td style="padding:8px;">T02</td><td>文生图</td><td>圆形穿戴屏</td><td>心率趋势页：圆屏健康数据可读</td><td>26vp/20vp/6vp 安全区、居中、图表可读</td></tr>
+          <tr><td style="padding:8px;">T03</td><td>图生图</td><td>手机 App</td><td>健康三环总览卡改成睡眠总览卡</td><td>保留卡片节奏、替换内容、字体和数据语义</td></tr>
+          <tr><td style="padding:8px;">T04</td><td>图生图</td><td>圆形穿戴屏</td><td>圆屏列表缩放改成运动模式列表</td><td>中心项 108%、边缘不裁切、图标清晰</td></tr>
+          <tr style="background:#eef6ff;"><td style="padding:8px;">T05</td><td>文生动图</td><td>圆形穿戴屏</td><td><strong>心率曲线从 0 点刷新到 24 点</strong></td><td>首帧空/起点、过程帧曲线绘制、尾帧完整 24h 曲线，安全区和布局稳定</td></tr>
+          <tr><td style="padding:8px;">T06</td><td>文生动图</td><td>手机 App</td><td>数据同步中到完成</td><td>Toast 避让底部导航，完成反馈克制</td></tr>
+          <tr><td style="padding:8px;">T07</td><td>图生动图</td><td>圆形穿戴屏</td><td>竖向 Swiper 导航点焦点切换</td><td>导航点同步、焦点状态、画面不漂移</td></tr>
+          <tr><td style="padding:8px;">T08</td><td>图生动图</td><td>手机 App</td><td>数据同步加载状态转完成</td><td>输入图身份保留、关键帧一致、多帧 GIF</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>T05 验收补充</h3>
+  <p>这个用例会重点观察：曲线是否真的有从左到右的绘制进度、0 点到 24 点的时间表达是否清楚、心率数值/坐标是否可读、圆形屏边缘是否裁切，以及三帧是否只是同一张静态图重复。</p>
+</div>
+
+<div class="options">
+  <div class="option" data-choice="approve-v2" onclick="toggleSelect(this)">
+    <div class="letter">✓</div>
+    <div class="content">
+      <h3>v2 可以</h3>
+      <p>下一步把 8 个用例展开成可执行测试单。</p>
+    </div>
+  </div>
+  <div class="option" data-choice="revise-more" onclick="toggleSelect(this)">
+    <div class="letter">↻</div>
+    <div class="content">
+      <h3>继续调整</h3>
+      <p>继续替换其他用例或补充更精确的验收点。</p>
+    </div>
+  </div>
+</div>
